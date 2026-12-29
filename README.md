@@ -4,6 +4,8 @@ Stop background jobs from popping up Command Prompt, PowerShell and Python windo
 
 If you run scheduled scripts with Windows Task Scheduler (bots, scrapers, data refreshes, backups), every run flashes a console window. It steals focus while you type. Silent Mode fixes that with one click, and puts everything back with another.
 
+![The Silent Mode window, with sample job names](screenshot.png)
+
 ## What it does
 
 | Button | Effect |
